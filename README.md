@@ -30,3 +30,6 @@ Both forms open the visitor's own email app with a message to **sales@kaema.com.
 - The privacy policy and terms are drafts. Have a lawyer check them, and add the registered company name and ABN.
 - The site must sit at the top of a domain or subdomain (not in a subfolder).
 - `og:url` and `og:image` in `index.html` assume https://kaema.com.au/.
+
+## License
+Copyright (c) 2026 3rd Eye Media. All rights reserved. This is not open source: no copying, changing or redistributing without written permission. See [LICENSE](LICENSE).

@@ -1,0 +1,70 @@
+PROPRIETARY LICENSE - ALL RIGHTS RESERVED
+
+Copyright (c) 2026 3rd Eye Media. All rights reserved.
+
+1. Ownership
+
+   This repository, including its source code, design, layout, text, images,
+   film, animation and documentation (the "Work"), is the property of
+   3rd Eye Media (the "Owner"), except for the material listed in section 5.
+   Access to the Work does not transfer any ownership or other right in it.
+
+2. No permission granted
+
+   This is not an open source license. Except as allowed by section 4, you may
+   not do any of the following, in whole or in part, without the Owner's prior
+   written permission:
+
+   a. copy, reproduce, publish, host or deploy the Work;
+   b. modify, adapt, translate or create derivative works from the Work;
+   c. distribute, sell, rent, lend, sublicense or transfer the Work;
+   d. use the Work in another product, website or service, whether or not for
+      profit; or
+   e. use the Work to train or fine-tune machine learning models.
+
+3. No false claims of ownership
+
+   You may not claim to own or to have created the Work, register any right in
+   it, or remove or change this license or any copyright notice.
+
+4. What remains allowed
+
+   a. Anything permitted by a separate written agreement with the Owner. If
+      that agreement conflicts with this license, the agreement applies.
+   b. Viewing the Work, and any other use that the law or the terms of service
+      of the platform hosting this repository allow without the Owner's
+      permission.
+   c. Visiting the published website in the ordinary way, subject to its own
+      terms and conditions.
+
+5. Material belonging to others
+
+   The Owner does not claim ownership of, and this license does not change the
+   rights in:
+
+   a. the Kaema Australia name, logo, trade marks and business content supplied
+      by Kaema Australia, which belong to Kaema Australia or its licensors;
+   b. brand partner names, logos, trade marks and product material, which
+      belong to their respective owners; and
+   c. third-party software and fonts, including React, GSAP, Lenis, Vite,
+      Bricolage Grotesque and Montserrat, which remain under their own
+      licenses.
+
+6. Ending of permission
+
+   Any permission given by the Owner ends automatically if you breach this
+   license. You must then stop using the Work and delete every copy you hold.
+
+7. No warranty and limited liability
+
+   To the extent permitted by law, the Work is provided "as is", without
+   warranties of any kind, and the Owner is not liable for any loss or damage
+   arising from its use. Nothing in this license excludes rights or guarantees
+   that cannot be excluded by law, including under the Australian Consumer Law.
+
+8. Governing law
+
+   This license is governed by the laws of New South Wales, Australia.
+
+For permission requests, contact 3rd Eye Media:
+https://github.com/3rdeyemedia-au
