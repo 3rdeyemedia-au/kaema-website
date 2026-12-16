@@ -19,7 +19,7 @@ npm run build     # finished site in dist/ (serve it over HTTP, never open the f
 - `src/story.js`: the opening story. Every scene is placed by scroll position (hundredths of a screen).
 - `src/film.js`: plays the film. Desktop uses `public/film.mp4`; phones and tablets use the pictures in `public/frames/`.
 - `src/site.js`: smooth scroll and the motion below the story. `src/style.css`: colours, type, layout.
-- `public/img/logo/`: pieces cut from the original logo file. They only move; they are never redrawn or recoloured.
+- `public/img/logo.png` and `public/img/logo/`: the original logo (`../assets/references/kaema-logo-original.webp`) and pieces cut from it by `../tools/split-logo.py 572 845 1290`. They only move; they are never redrawn or recoloured.
 - `../tools/lay-logo-pieces.py`: places the logo pieces on the container in the film.
 
 ## Where enquiries go

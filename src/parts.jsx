@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { EMAIL, PHONE, PHONE_HREF, ADDRESS, MAP_HREF, PAGES } from "./content.js";
 
 export function Logo({ className = "" }) {
-  return <img className={`logo ${className}`} src="/img/logo.png" alt="Kaema Australia" width="920" height="304" />;
+  return <img className={`logo ${className}`} src="/img/logo.png" alt="Kaema Australia" width="2040" height="674" />;
 }
 
 export function Header({ page }) {
